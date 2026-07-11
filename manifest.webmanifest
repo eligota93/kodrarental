@@ -1,0 +1,15 @@
+{
+  "name": "Kodra Rental",
+  "short_name": "Kodra Rental",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F8FAF8",
+  "theme_color": "#045B32",
+  "icons": [
+    {
+      "src": "images/logo/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    }
+  ]
+}

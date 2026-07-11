@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Zëvendëso URL-në më poshtë me domainin final para publikimit.
+Sitemap: https://your-domain.example/sitemap.xml
